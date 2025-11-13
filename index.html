@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Ana</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <div id="logo"><img src="logo.png" alt="Logo"></div>
+
+    <nav id="botao">
+      <a href="#sobre">Sobre mim</a>
+      <a href="#habilidadess">Habilidades</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+
+    <button id="darkToggle">🌙</button>
+  </header>
+
+  <div id="pag1">
+    <canvas id="particles"></canvas>
+
+    <div class="fundo">
+      <h1>Olá, eu sou <span>Ana</span></h1>
+      <p>Desenvolvedora </p>
+      <a href="#habilidadess" class="btn">Ver Portfólio</a>
+    </div>
+  </div>
+
+  <main>
+    
+    <div id="sobre">
+      <div id="txt1">Sobre mim </div>
+      <div id="lados">
+        <div id="quadrado">
+          <img id="foto"   src="IMG_8249.jpeg" alt="" height="700px">     
+        </div>
+    
+        <h2 id="sobree">Sou estudante da área de Tecnologia da Informação, <br>
+          apaixonada por desenvolvimento e inovação. <br>
+      Tenho interesse em criar soluções criativas e funcionais, <br>
+      unindo design e tecnologia para oferecer a melhor experiência ao usuário. <br>
+     Estou sempre em busca de novos aprendizados e desafios que <br>   
+     ampliem minhas habilidades na área de TI.</h2> 
+          </div>
+     
+    </div>
+    
+
+
+
+    <!-- HABILIDADES -->
+    <section id="habilidadess">
+      <h2>Habilidades</h2>
+      <div class="grade-habilidades">
+        <div class="habilidade"><img src="do-sustenido.png" alt="C#" onclick="abrirModal('C#')"></div>
+        <div class="habilidade"><img src="css-3.png" alt="CSS3" onclick="abrirModal('CSS3')"></div>
+        <div class="habilidade"><img src="html.png" alt="HTML5" onclick="abrirModal('HTML5')"></div>
+        <div class="habilidade"><img src="js.png" alt="JavaScript" onclick="abrirModal('JavaScript')"></div>
+        <div class="habilidade"><img src="mysql.png" alt="MySQL" onclick="abrirModal('MySQL')"></div>
+        <div class="habilidade"><img src="linux.png" alt="Linux" onclick="abrirModal('Linux')"></div>
+        <div class="habilidade"><img src="canva.jpg" alt="Canva" onclick="abrirModal('Canva')"></div>
+        <div class="habilidade"><img src="figma.png" alt="Figma" onclick="abrirModal('Figma')"></div>
+      </div>
+    </section>
+   
+      <div id="linha"></div>
+      <br>
+    <section id="projetos">
+      <h2>Projetos </h2>
+      <div class="cards">
+        <div class="cardprojeto">
+          <h3>Projeto 1 </h3>
+          <p></p>
+        </div>
+        <div class="cardprojeto">
+          <h3>Projeto 2</h3>
+          <p></p>
+        </div>
+        <div class="cardprojeto">
+          <h3> Projeto 3</h3>
+          <p></p>
+        </div>
+      </div>
+    </section>
+    <br>
+
+    <div id="linha"></div>
+
+    <!-- CONTATO -->
+    <section id="contato">
+      <h2>Entre em Contato</h2>
+      <form>
+        <input type="text" placeholder="Nome" required>
+        <input type="email" placeholder="E-mail" required>
+        <input id="telefone" oninput=mascara_telefone() maxlength="14" type="tel" placeholder="Telefone">
+        <textarea placeholder="Mensagem" rows="4" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+  <!-- MODAL -->
+  <dialog id="modal">
+    <div class="conteudo-modal">
+      <h2 id="tituloModal">Habilidade</h2>
+      <p id="textoModal">Descrição da habilidade.</p>
+      <button id="fecharModal" onclick="fecharModal()">Fechar</button>
+    </div>
+  </dialog>
+
+  <footer>
+    <p>© 2025 Ana | Portifólio de TI </p>
+  </footer>
+
+
+
+
+</body>
